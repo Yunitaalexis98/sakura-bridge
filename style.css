@@ -1,0 +1,110 @@
+body {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin: 0;
+}
+
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-green {
+  display: inline-block;
+  background: #1fa971;
+  color: white;
+  font-weight: 700;
+  padding: 15px 30px;
+  border-radius: 4px;
+}
+
+.btn-green:hover {
+  background: #178a5b;
+}
+
+.card-white {
+  background: white;
+  padding: 30px;
+  border-radius: 4px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.banner {
+  background: #8c1c3a;
+  color: white;
+  padding: 100px 0;
+}
+
+.banner h1 {
+  font-size: 44px;
+  margin-top: 0;
+}
+
+.banner p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.section {
+  background: #f5f7fa;
+  padding: 80px 0;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cards .card-white {
+  width: 240px; /* 240 + 2 x 30 de padding = 300px */
+}
+
+.cards h3 {
+  margin-top: 0;
+}
+
+.footer {
+  background: #8c1c3a;
+  color: white;
+  padding: 30px 0;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 1040px) {
+  .container {
+    width: auto;
+    margin: 0 20px;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .cards {
+    display: block;
+  }
+
+  .cards .card-white {
+    width: auto;
+    margin-bottom: 20px;
+  }
+}
